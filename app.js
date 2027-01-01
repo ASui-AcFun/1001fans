@@ -1,4 +1,4 @@
-import {createLoader} from './data-loader.js?v=5';
+import {createLoader} from './data-loader.js?v=6';
 import {prepareSearch,searchItems,snippet,highlightParts} from './search.js?v=5';
 clearTimeout(window.archiveBootTimer);
 const paths = {
